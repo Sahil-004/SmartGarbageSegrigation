@@ -21,7 +21,7 @@ st.markdown(html_temp, unsafe_allow_html=True)
 
 labels = gen_labels()
 
-st.markdown(html_temp, unsafe_allow_html=True)
+
 
 opt = st.selectbox(
     "How do you want to upload the image for classification?\n",
