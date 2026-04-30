@@ -5,6 +5,20 @@ from PIL import Image
 import urllib.request
 from utils import *
 
+
+html_temp = '''
+  <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; margin-top: -50px">
+    <div style="display: flex; flex-direction: row; align-items: center; justify-content: center;">
+     <center><h1 style="color: #000; font-size: 50px;"><span style="color: #0e7d73">Smart </span>Garbage</h1></center>
+    </div>
+    <div style="margin-top: -20px">
+    <img src="https://i.postimg.cc/W3Lx45QB/Waste-management-pana.png" style="width: 400px;">
+    </div>  
+  </div>
+'''
+
+st.markdown(html_temp, unsafe_allow_html=True)
+
 labels = gen_labels()
 
 st.markdown(html_temp, unsafe_allow_html=True)
